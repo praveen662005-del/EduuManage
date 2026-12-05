@@ -1,0 +1,2 @@
+# EduuManage
+Education Management System
